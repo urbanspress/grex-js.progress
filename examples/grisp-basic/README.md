@@ -7,10 +7,10 @@ This example demonstrates **Fluid Grisp Sync** (`ADR-027b`) and **GRAB API Data 
 
 ## Run with Grisp
 
-From the `C:\Development\GRAB` (or installed `grab` binary) directory:
+From the `C:\Development\grab.progress` (or installed `grab` binary) directory:
 
 ```sh
-grab serve --addr 127.0.0.1:8080 --static C:\Development\grex-js\examples\grisp-basic\public --reload C:\Development\grex-js\examples\grisp-basic\app.grab
+grab serve --addr 127.0.0.1:8080 --static C:\Development\grex-js.progress\examples\grisp-basic\public --reload C:\Development\grex-js.progress\examples\grisp-basic\app.grab
 ```
 
 Then open `http://127.0.0.1:8080/` in your browser. Editing `public/grex/tokens.css` or `public/grex/app.css` triggers Grisp's `--reload` watcher and updates `server.asset`'s `?v=<hash>` query string automatically with zero container restarts.

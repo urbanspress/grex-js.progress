@@ -1,7 +1,7 @@
 # Grex JS Roadmap
 
 **Repositories:** `urbanspress/grex-js.progress` (active development) / `urbanspress/grex-js.stable` (verified releases)  
-**Grex JS** is the lightweight reactive frontend runtime and zero-wrapper-div native UI element library powering **Grex Theme Builder**, **GrabLab CMS**, and **Groxy AI** on top of **GRAB** and **Grisp**.
+**Grex JS** is the lightweight reactive frontend runtime and zero-wrapper-div native UI element library powering **Grex Theme Builder**, **GrabLab CMS**, and **Grex AI** on top of **GRAB** and **Grisp**.
 
 ---
 

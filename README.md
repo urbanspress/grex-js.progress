@@ -1,6 +1,6 @@
 # Grex JS
 
-**Grex JS** is the lightweight reactive frontend runtime and zero-wrapper-div native UI element library powering **Grex Theme Builder**, **GrabLab CMS**, and **Groxy AI** on top of **GRAB** and **Grisp**.
+**Grex JS** is the lightweight reactive frontend runtime and zero-wrapper-div native UI element library powering **Grex Theme Builder**, **GrabLab CMS**, and **Grex AI** on top of **GRAB** and **Grisp**.
 
 ## How Grex JS Fits Into the GRAB Ecosystem
 
@@ -8,7 +8,7 @@
 2. **Grex JS** (`urbanspress/grex-js.progress` / `urbanspress/grex-js.stable`) — Fine-grained reactive frontend signals, zero-wrapper-div semantic HTML elements, responsive CSS design tokens, and the split-screen preview bridge.
 3. **GrabLab CMS** (`urbanspress/grablab-cms.progress` / `urbanspress/grablab-cms.stable`) — Savvy CMS with pretty permalinks, content types, and publishing workflows.
 4. **Grex Theme Builder** (`urbanspress/grex-builder.progress` / `urbanspress/grex-builder.stable`) — Responsive-first visual page and conditional theme builder powered by Grex JS.
-5. **Groxy AI** *(planned: `urbanspress/groxy-ai.progress` / `urbanspress/groxy-ai.stable`)* — Autonomous design & CMS agent using `grab mcp` and Grex JS elements.
+5. **Grex AI** *(planned: `urbanspress/groxy-ai.progress` / `urbanspress/groxy-ai.stable`)* — Autonomous design & CMS agent using `grab mcp` and Grex JS elements.
 6. **Gashboard + Grabtaculous** *(planned: `urbanspress/gashboard.progress` / `urbanspress/gashboard.stable`)* — Discreet desktop VPS control panel and 1-click app installer.
 
 ## Design Principles
