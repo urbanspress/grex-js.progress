@@ -8,7 +8,7 @@
 2. **Grex JS** (`urbanspress/grex-js.progress` / `urbanspress/grex-js.stable`) — Fine-grained reactive frontend signals, zero-wrapper-div semantic HTML elements, responsive CSS design tokens, and the split-screen preview bridge.
 3. **GrabLab CMS** (`urbanspress/grablab-cms.progress` / `urbanspress/grablab-cms.stable`) — Savvy CMS with pretty permalinks, content types, and publishing workflows.
 4. **Grex Theme Builder** (`urbanspress/grex-builder.progress` / `urbanspress/grex-builder.stable`) — Responsive-first visual page and conditional theme builder powered by Grex JS.
-5. **Grex AI** *(planned: `urbanspress/groxy-ai.progress` / `urbanspress/groxy-ai.stable`)* — Autonomous design & CMS agent using `grab mcp` and Grex JS elements.
+5. **Grex AI** (`urbanspress/grex-ai.progress` / `urbanspress/grex-ai.stable`) — Autonomous design & CMS agent using `grab mcp` and Grex JS elements.
 6. **Gashboard + Grabtaculous** *(planned: `urbanspress/gashboard.progress` / `urbanspress/gashboard.stable`)* — Discreet desktop VPS control panel and 1-click app installer.
 
 ## Design Principles
@@ -24,7 +24,7 @@
 ## Repository Structure
 
 - `src/` — Zero-dependency ES modules (`signals.js`, `security.js`, `tokens.js`, `dom.js`, `elements.js`, `interactive.js`, `data.js`, `theme.js`, `a11y.js`, `catalog.js`, `bridge.js`, `index.js`).
-- `grex.elements.json` — Machine-readable schema catalog covering all 20 Grex JS semantic elements for Groxy AI (`grab mcp`), Grex Theme Builder, and GrabLab CMS.
+- `grex.elements.json` — Machine-readable schema catalog covering all 20 Grex JS semantic elements for Grex AI (`grab mcp`), Grex Theme Builder, and GrabLab CMS.
 - `tests/` — Automated unit, DOM, XSS/CSP security, element, interactive/keyboard, data-client, theme/a11y/catalog, token, bridge, and release bundle tests (`npm test`).
 - `examples/grisp-basic/` — Runnable GRAB 1.0 + Grisp `server.asset`, `--reload`, `ForEach`, `Form`, and `createGrabClient` example.
 - `scripts/build-release-assets.mjs` — Builds clean browser-ready bundles in `dist/` and regenerates `grex.elements.json`.
